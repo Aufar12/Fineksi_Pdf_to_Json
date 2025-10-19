@@ -1,0 +1,1052 @@
+[
+    {
+        "Assets (Current / Non-current)": {
+            "CurrentAssets": {
+                "KasDanSetaraKas": {
+                    "note": "4, 34",
+                    "31-Mar-22": "366,170,318,267",
+                    "31-Dec-21": "360,662,679,743"
+                },
+                "DepositoBerjangka": {
+                    "note": "5, 34",
+                    "31-Mar-22": "29,356,403,715",
+                    "31-Dec-21": "24,219,914,929"
+                },
+                "PiutangUsaha": {
+                    "PihakKetiga": {
+                        "note": "6, 34",
+                        "31-Mar-22": "98,122,199,195",
+                        "31-Dec-21": "83,071,117,010",
+                        "CadanganKerugianPenurunanNilai": {
+                            "31-Mar-22": "1,740,122,991",
+                            "31-Dec-21": "1,743,654,184"
+                        }
+                    },
+                    "PihakBerelasi": {
+                        "note": "31",
+                        "31-Mar-22": "932,386,170",
+                        "31-Dec-21": "684,677,718"
+                    }
+                },
+                "PiutangLainLain": {
+                    "PihakKetiga": {
+                        "31-Mar-22": "237,771,254",
+                        "31-Dec-21": "254,139,325"
+                    }
+                },
+                "Persediaan": {
+                    "note": "7",
+                    "31-Mar-22": "149,213,355,545",
+                    "31-Dec-21": "168,288,992,651",
+                    "CadanganPenurunanNilai": {
+                        "31-Mar-22": "0",
+                        "31-Dec-21": "1,384,722,861"
+                    }
+                },
+                "PajakDibayarDimuka": {
+                    "note": "16a",
+                    "31-Mar-22": "1,373,266,026",
+                    "31-Dec-21": "11,330,792"
+                },
+                "BebanDibayarDimukaDanUangMuka": {
+                    "note": "8",
+                    "31-Mar-22": "1,902,283,115",
+                    "31-Dec-21": "5,864,472,120"
+                },
+                "AsetLancarLainnya": {
+                    "note": "34",
+                    "31-Mar-22": "715,406,776",
+                    "31-Dec-21": "716,097,870"
+                },
+                "TotalAsetLancar": {
+                    "31-Mar-22": "648,023,390,063",
+                    "31-Dec-21": "643,773,422,158"
+                }
+            },
+            "NonCurrentAssets": {
+                "PiutangLainLainPihakBerelasi": {
+                    "note": "31, 34",
+                    "31-Mar-22": "199,647,630",
+                    "31-Dec-21": "199,841,850"
+                },
+                "InvestasiPadaEntitasAsosiasi": {
+                    "note": "9",
+                    "31-Mar-22": "579,608,604",
+                    "31-Dec-21": "580,172,455"
+                },
+                "AsetKeuanganFVOCI": {
+                    "note": "10, 33, 34",
+                    "31-Mar-22": "56,674,827,419",
+                    "31-Dec-21": "53,136,538,636"
+                },
+                "AsetTetap": {
+                    "note": "11",
+                    "31-Mar-22": "456,099,198,267",
+                    "31-Dec-21": "459,573,571,345",
+                    "AkumulasiPenyusutan": {
+                        "31-Mar-22": "165,795,296,399",
+                        "31-Dec-21": "160,620,032,054"
+                    }
+                },
+                "AsetTakBerwujud": {
+                    "note": "12",
+                    "31-Mar-22": "457,260,964",
+                    "31-Dec-21": "511,213,187",
+                    "AkumulasiAmortisasi": {
+                        "31-Mar-22": "1,498,963,503",
+                        "31-Dec-21": "1,402,216,280"
+                    }
+                },
+                "UangMukaPerolehanAsetTetap": {
+                    "note": "13",
+                    "31-Mar-22": "10,084,318,096",
+                    "31-Dec-21": "6,235,779,401"
+                },
+                "TaksiranTagihanRestitusiPajakPenghasilan": {
+                    "note": "16b",
+                    "31-Mar-22": "4,953,640",
+                    "31-Dec-21": "-"
+                },
+                "AsetPajakTangguhan": {
+                    "note": "16d",
+                    "31-Mar-22": "724,452,993",
+                    "31-Dec-21": "1,554,206,231"
+                },
+                "TotalAsetTidakLancar": {
+                    "31-Mar-22": "524,824,267,613",
+                    "31-Dec-21": "521,791,323,105"
+                }
+            },
+            "TotalAset": {
+                "31-Mar-22": "1,172,847,657,676",
+                "31-Dec-21": "1,165,564,745,263"
+            }
+        }
+    },
+    {
+        "Liabilities (Current / Non-current)": {
+            "current_liabilities": [
+                {
+                    "label": "Utang bank jangka pendek",
+                    "notes": [
+                        "14",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "5,830,487,180",
+                        "31-Dec-21": "28,907,055,212"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.17,
+                        "top": 95.7,
+                        "bottom": 103.37
+                    },
+                    "raw_text": "Utang bank jangka pendek 14, 34 1 5,830,487,180 28,907,055,212"
+                },
+                {
+                    "label": "Utang usaha - Pihak ketiga",
+                    "notes": [
+                        "15",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "4,781,921,175",
+                        "31-Dec-21": "31,551,310,050"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.17,
+                        "top": 114.66,
+                        "bottom": 122.33
+                    },
+                    "raw_text": "- Pihak ketiga 2 4,781,921,175 31,551,310,050"
+                },
+                {
+                    "label": "Utang usaha - Pihak berelasi",
+                    "notes": [
+                        "15",
+                        "30",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "1,945,337,010",
+                        "31-Dec-21": "2,017,320,396"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.2,
+                        "top": 124.14,
+                        "bottom": 131.81
+                    },
+                    "raw_text": "- Pihak berelasi 30 1,945,337,010 2,017,320,396"
+                },
+                {
+                    "label": "Utang pajak",
+                    "notes": [
+                        "16c"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "9,469,093,790",
+                        "31-Dec-21": "9,340,820,989"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.2,
+                        "top": 133.62,
+                        "bottom": 141.29
+                    },
+                    "raw_text": "Utang pajak 16c 9,469,093,790 9,340,820,989"
+                },
+                {
+                    "label": "Liabilitas imbalan kerja jangka pendek",
+                    "notes": [
+                        "17",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "302,030,536",
+                        "31-Dec-21": "4,752,467,212"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.2,
+                        "top": 143.1,
+                        "bottom": 150.77
+                    },
+                    "raw_text": "Liabilitas imbalan kerja jangka pendek 17, 34 302,030,536 4,752,467,212"
+                },
+                {
+                    "label": "Beban Akrual",
+                    "notes": [
+                        "18",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "2,043,360,164",
+                        "31-Dec-21": "1,829,495,271"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.2,
+                        "top": 152.58,
+                        "bottom": 160.25
+                    },
+                    "raw_text": "Beban Akrual 18, 34 2,043,360,164 1,829,495,271"
+                },
+                {
+                    "label": "Utang dividen",
+                    "notes": [
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "1,072,127,413",
+                        "31-Dec-21": "1,072,127,413"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.2,
+                        "top": 162.06,
+                        "bottom": 169.73
+                    },
+                    "raw_text": "Utang dividen 34 1,072,127,413 1,072,127,413"
+                },
+                {
+                    "label": "Utang Bank (bagian lancar dari jangka panjang)",
+                    "notes": [
+                        "14",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "1,475,008,567",
+                        "31-Dec-21": "1,476,443,476"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.2,
+                        "top": 190.5,
+                        "bottom": 198.17
+                    },
+                    "raw_text": "Utang Bank 14, 34 1,475,008,567 1,476,443,476"
+                },
+                {
+                    "label": "Liabilitas Sewa (bagian lancar dari jangka panjang)",
+                    "notes": [
+                        "19",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "569,693,591",
+                        "31-Dec-21": "755,220,593"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.19,
+                        "top": 199.98,
+                        "bottom": 207.65
+                    },
+                    "raw_text": "Liabilitas Sewa 19,34 569,693,591 755,220,593"
+                },
+                {
+                    "label": "Utang Lain-Lain",
+                    "notes": [],
+                    "amounts": {
+                        "31-Mar-22": "1,330,566,131",
+                        "31-Dec-21": "1,278,821,167"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.2,
+                        "top": 209.46,
+                        "bottom": 217.13
+                    },
+                    "raw_text": "Utang Lain-Lain 1,330,566,131 1,278,821,167"
+                }
+            ],
+            "non_current_liabilities": [
+                {
+                    "label": "Utang Bank",
+                    "notes": [
+                        "14",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "1,527,315,973",
+                        "31-Dec-21": "1,897,912,636"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.2,
+                        "top": 260.82,
+                        "bottom": 268.49
+                    },
+                    "raw_text": "Utang Bank 14, 34 1,527,315,973 1,897,912,636"
+                },
+                {
+                    "label": "Liabilitas Sewa",
+                    "notes": [
+                        "19",
+                        "34"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "7,536,414,953",
+                        "31-Dec-21": "17,553,474,622"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.17,
+                        "top": 270.3,
+                        "bottom": 277.97
+                    },
+                    "raw_text": "Liabilitas Sewa 19,34 1 7,536,414,953 17,553,474,622"
+                },
+                {
+                    "label": "Liabilitas Pajak Tangguhan",
+                    "notes": [
+                        "16d"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "4,587,458,876",
+                        "31-Dec-21": "4,591,921,620"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.2,
+                        "top": 279.78,
+                        "bottom": 287.45
+                    },
+                    "raw_text": "Liabilitas Pajak Tangguhan 16d 4,587,458,876 4,591,921,620"
+                },
+                {
+                    "label": "Liabilitas atas imbalan pasca kerja",
+                    "notes": [
+                        "17"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "8,140,908,542",
+                        "31-Dec-21": "28,140,908,542"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.17,
+                        "top": 289.26,
+                        "bottom": 296.93
+                    },
+                    "raw_text": "Liabilitas atas imbalan pasca kerja 17 2 8,140,908,542 28,140,908,542"
+                }
+            ],
+            "totals": {
+                "current_total": {
+                    "label": "Total liabilitas jangka pendek",
+                    "notes": [
+                        "5"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "8,819,625,557",
+                        "31-Dec-21": "82,981,081,779"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.16,
+                        "top": 221.22,
+                        "bottom": 228.89
+                    },
+                    "raw_text": "Total liabilitas jangka pendek 5 8,819,625,557 82,981,081,779"
+                },
+                "non_current_total": {
+                    "label": "Total liabilitas jangka panjang",
+                    "notes": [
+                        "5"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "1,792,098,344",
+                        "31-Dec-21": "52,184,217,420"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 101.88,
+                        "x1": 526.17,
+                        "top": 300.42,
+                        "bottom": 308.09
+                    },
+                    "raw_text": "Total liabilitas jangka panjang 5 1,792,098,344 52,184,217,420"
+                },
+                "liabilities_total": {
+                    "label": "TOTAL LIABILITAS",
+                    "notes": [
+                        "1"
+                    ],
+                    "amounts": {
+                        "31-Mar-22": "10,611,723,901",
+                        "31-Dec-21": "135,165,299,199"
+                    },
+                    "page": 5,
+                    "coords": {
+                        "x0": 90.36,
+                        "x1": 526.19,
+                        "top": 321.06,
+                        "bottom": 328.73
+                    },
+                    "raw_text": "TOTAL LIABILITAS 1 10,611,723,901 135,165,299,199"
+                }
+            }
+        }
+    },
+    {
+        "Equity": {
+            "page": 8,
+            "company": "PT. EKADHARMA INTERNATIONAL TBK, DAN ENTITAS ANAK",
+            "report_title": "LAPORAN PERUBAHAN EKUITAS KONSOLIDASIAN",
+            "period": "Periode yang berakhir pada Tanggal 31 Maret 2022 dan 2021",
+            "currency": "(Disajikan dalam Rupiah, kecuali dinyatakan lain)",
+            "headers_raw": [
+                {
+                    "top": 109.1,
+                    "bottom": 114.39,
+                    "text": "Komponen Ekuitas Lain Saldo Laba"
+                },
+                {
+                    "top": 141.62,
+                    "bottom": 146.91,
+                    "text": "Keuntungan yang belum"
+                },
+                {
+                    "top": 148.46,
+                    "bottom": 153.75,
+                    "text": "Selisih Kus Keuntungan yang direalisasi atas perubahan"
+                },
+                {
+                    "top": 155.3,
+                    "bottom": 160.59,
+                    "text": "karena belum direalisasi nilai wajar aset keuangan"
+                },
+                {
+                    "top": 162.14,
+                    "bottom": 167.43,
+                    "text": "penjabaran atas perubahan nilai pada nilai wajar aset Total ekuitas yang"
+                },
+                {
+                    "top": 168.98,
+                    "bottom": 174.27,
+                    "text": "Modal Tambahan Selisih transaksi laporan wajar aset keuangan keuangan melaui Surplus atas dapat diatribusikan"
+                },
+                {
+                    "top": 175.82,
+                    "bottom": 181.11,
+                    "text": "ditempatkan dan modal disetor - perubahan ekuitas - kleuangan dalam yang tersedia untuk penghasilan komprehensif Pengukuran kembali Revaluasi Aset Belum ditentukan Telah ditentukan kepada pemilik Kepentingan Non"
+                },
+                {
+                    "top": 182.66,
+                    "bottom": 187.95,
+                    "text": "disetor penuh - neto entitas anak mata uang asing dijual lain Program Imbalan Pasti Tetap - neto Penggunaannya Penggunaannya entitas induk Pengendali TOTAL EKUITAS"
+                }
+            ],
+            "rows": [
+                {
+                    "label": "Saldo per 01 Januari 2021",
+                    "top": 189.62,
+                    "bottom": 194.3,
+                    "raw": "Saldo per 01 Januari 2021 3 4,938,750,000 1 38,490,000 ( 3,528,637,968) 1 6,283,775,681 - 26,287,454,965 (6,202,022,525) 2 76,302,451,162 571,664,170,983 7 ,200,000,000 923,084,432,298 2 9,278,125,364 952,362,557,662"
+                },
+                {
+                    "label": "Deklarasi Deviden 23",
+                    "top": 196.94,
+                    "bottom": 201.62,
+                    "raw": "Deklarasi Deviden 23 - - - - - - - - - - - -"
+                },
+                {
+                    "label": "Amortisasi Surplus Revaluasi Aset Tetap 11 (2021)",
+                    "parts": [
+                        {
+                            "top": 204.26,
+                            "bottom": 208.94,
+                            "text": "Amortisasi Surplus Revaluasi"
+                        },
+                        {
+                            "top": 211.58,
+                            "bottom": 216.26,
+                            "text": "Aset Tetap 11 - - - - - - - ( 574,436,721) 574,436,721 - - - -"
+                        }
+                    ]
+                },
+                {
+                    "label": "Laba tahun berjalan (2021)",
+                    "top": 218.9,
+                    "bottom": 223.58,
+                    "raw": "Laba tahun berjalan - - - - - - - - 30,344,272,874 - 30,344,272,874 1 ,572,544,561 31,916,817,435"
+                },
+                {
+                    "label": "Penghasilan Komprehensif lain tahun berjalan (2021)",
+                    "parts": [
+                        {
+                            "top": 226.22,
+                            "bottom": 230.9,
+                            "text": "Penghasilan Komprehensif"
+                        },
+                        {
+                            "top": 233.54,
+                            "bottom": 238.22,
+                            "text": "lain tahun berjalan - - - 4 91,752,571 - 2,433,644,375 - - - - 2,925,396,946 - 2,925,396,946"
+                        }
+                    ]
+                },
+                {
+                    "label": "Saldo per 31 Maret 2021",
+                    "top": 247.58,
+                    "bottom": 252.26,
+                    "raw": "Saldo per 31 Maret 2021 3 4,938,750,000 1 38,490,000 ( 3,528,637,968) 1 6,775,528,252 - 28,721,099,340 (6,202,022,525) 275,728,014,441 602,582,880,578 7 ,200,000,000 956,354,102,118 3 0,850,669,925 987,204,772,043"
+                },
+                {
+                    "label": "Saldo per 01 Januari 2022",
+                    "top": 261.98,
+                    "bottom": 266.66,
+                    "raw": "Saldo per 01 Januari 2022 3 4,938,750,000 1 38,490,000 ( 3,528,637,968) 1 3,072,283,357 - 30,777,817,918 (5,290,531,634) 2 74,004,704,278 646,926,708,288 7 ,200,000,000 998,239,584,239 3 2,159,861,825 1,030,399,446,064"
+                },
+                {
+                    "label": "Deklarasi Deviden 22",
+                    "top": 282.26,
+                    "bottom": 286.94,
+                    "raw": "Deklarasi Deviden 22 - - - - - - - - - - - -"
+                },
+                {
+                    "label": "Amortisasi Surplus Revaluasi Aset Tetap 11 (2022)",
+                    "parts": [
+                        {
+                            "top": 289.58,
+                            "bottom": 294.26,
+                            "text": "Amortisasi Surplus Revaluasi"
+                        },
+                        {
+                            "top": 296.9,
+                            "bottom": 301.58,
+                            "text": "Aset Tetap 11 - - - - - - - ( 481,266,074) 481,266,074 - - - -"
+                        }
+                    ]
+                },
+                {
+                    "label": "Deviden kas kepada Kepentingan Non Pengendali",
+                    "parts": [
+                        {
+                            "top": 304.22,
+                            "bottom": 308.9,
+                            "text": "Deviden kas kepada"
+                        },
+                        {
+                            "top": 311.54,
+                            "bottom": 316.22,
+                            "text": "Kepentingan Non Pengendali - - - - - - - - - - - - -"
+                        }
+                    ]
+                },
+                {
+                    "label": "Laba tahun berjalan (2022)",
+                    "top": 318.86,
+                    "bottom": 323.54,
+                    "raw": "Laba tahun berjalan - - - - - - - - 28,438,756,359 - 28,438,756,359 8 84,114,980 29,322,871,339"
+                },
+                {
+                    "label": "Penghasilan Komprehensif lain tahun berjalan (2022)",
+                    "parts": [
+                        {
+                            "top": 326.18,
+                            "bottom": 330.86,
+                            "text": "Penghasilan Komprehensif"
+                        },
+                        {
+                            "top": 333.5,
+                            "bottom": 338.19,
+                            "text": "lain tahun berjalan - - - (246,248,879) - 2,759,865,251 - - - - 2,513,616,372 - 2,513,616,372"
+                        }
+                    ]
+                },
+                {
+                    "label": "Saldo per 31 Maret 2022",
+                    "top": 347.54,
+                    "bottom": 352.22,
+                    "raw": "Saldo per 31 Maret 2022 3 4,938,750,000 1 38,490,000 ( 3,528,637,968) 1 2,826,034,478 - 33,537,683,169 (5,290,531,634) 273,523,438,204 675,846,730,721 7 ,200,000,000 1,029,191,956,970 3 3,043,976,805 1,062,235,933,775"
+                }
+            ],
+            "footnotes": [
+                {
+                    "top": 355.46,
+                    "bottom": 360.14,
+                    "text": "*) Berdiri sendiri (Catatan 3)"
+                }
+            ]
+        }
+    },
+    {
+        "Income Statement Items": {
+            "entity": "P.T. EKADHARMA INTERNATIONAL TBK. DAN ENTITAS ANAK",
+            "report": "Laporan Laba Rugi dan Penghasilan Komprehensif Lain Konsolidasian",
+            "periods": [
+                "31-Mar-22",
+                "31-Mar-21"
+            ],
+            "currency": "IDR",
+            "unit": "Rupiah penuh",
+            "items": [
+                {
+                    "label": "PENJUALAN NETO",
+                    "note": "24",
+                    "values": {
+                        "31-Mar-22": "175226219638",
+                        "31-Mar-21": "153984500929"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.48,
+                        "top": 142.87,
+                        "bottom": 152.81
+                    }
+                },
+                {
+                    "label": "BEBAN POKOK PENJUALAN",
+                    "note": "25",
+                    "values": {
+                        "31-Mar-22": "-118689048291",
+                        "31-Mar-21": "-95202191426"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 523.22,
+                        "top": 155.11,
+                        "bottom": 165.05
+                    }
+                },
+                {
+                    "label": "LABA BRUTO",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "56537171347",
+                        "31-Mar-21": "58782309503"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.37,
+                        "top": 179.59,
+                        "bottom": 189.53
+                    }
+                },
+                {
+                    "label": "Beban Usaha",
+                    "note": "26",
+                    "values": {
+                        "31-Mar-22": "-22396645611",
+                        "31-Mar-21": "-22089847038"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 523.22,
+                        "top": 204.07,
+                        "bottom": 214.01
+                    }
+                },
+                {
+                    "label": "Pendapatan Operasi Lain",
+                    "note": "27",
+                    "values": {
+                        "31-Mar-22": "699443171",
+                        "31-Mar-21": "157006718"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.43,
+                        "top": 216.31,
+                        "bottom": 226.25
+                    }
+                },
+                {
+                    "label": "Beban Operasi Lain",
+                    "note": "27",
+                    "values": {
+                        "31-Mar-22": "0",
+                        "31-Mar-21": "-75463817"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 523.17,
+                        "top": 228.55,
+                        "bottom": 238.49
+                    }
+                },
+                {
+                    "label": "LABA USAHA",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "34839968907",
+                        "31-Mar-21": "36774005366"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.37,
+                        "top": 253.03,
+                        "bottom": 262.97
+                    }
+                },
+                {
+                    "label": "Bagian atas Laba (rugi) bersih entitas asosiasi",
+                    "note": "9",
+                    "values": {
+                        "31-Mar-22": null,
+                        "31-Mar-21": null
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 511.38,
+                        "top": 277.51,
+                        "bottom": 287.45
+                    }
+                },
+                {
+                    "label": "Pendapatan Keuangan",
+                    "note": "28",
+                    "values": {
+                        "31-Mar-22": "1587100642",
+                        "31-Mar-21": "2293467655"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.38,
+                        "top": 289.03,
+                        "bottom": 298.97
+                    }
+                },
+                {
+                    "label": "Beban Keuangan",
+                    "note": "28",
+                    "values": {
+                        "31-Mar-22": "-497850672",
+                        "31-Mar-21": "-805836357"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 523.16,
+                        "top": 301.27,
+                        "bottom": 311.21
+                    }
+                },
+                {
+                    "label": "LABA SEBELUM PAJAK PENGHASILAN",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "35929218877",
+                        "31-Mar-21": "38261636664"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.37,
+                        "top": 325.75,
+                        "bottom": 335.69
+                    }
+                },
+                {
+                    "label": "Pajak Kini",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "-6555017832",
+                        "31-Mar-21": "-6542966122"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 523.12,
+                        "top": 362.47,
+                        "bottom": 372.41
+                    }
+                },
+                {
+                    "label": "Pajak tangguhan",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "-51329706",
+                        "31-Mar-21": "198146893"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.43,
+                        "top": 374.71,
+                        "bottom": 384.65
+                    }
+                },
+                {
+                    "label": "Total Beban Pajak - Neto",
+                    "note": "16d",
+                    "values": {
+                        "31-Mar-22": "-6606347538",
+                        "31-Mar-21": "-6344819229"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 124.68,
+                        "x1": 523.12,
+                        "top": 386.95,
+                        "bottom": 396.89
+                    }
+                },
+                {
+                    "label": "LABA TAHUN BERJALAN",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "29322871339",
+                        "31-Mar-21": "31916817435"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 520.37,
+                        "top": 411.19,
+                        "bottom": 421.13
+                    }
+                },
+                {
+                    "label": "Perubahan nilai wajar aset keuangan pada nilai wajar keuangan melalui penghasilan komprehensif lain",
+                    "note": "10",
+                    "values": {
+                        "31-Mar-22": "3538288783",
+                        "31-Mar-21": "3120056891"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.38,
+                        "top": 498.55,
+                        "bottom": 508.49
+                    }
+                },
+                {
+                    "label": "Pajak Penghasilan terkait",
+                    "note": "16d",
+                    "values": {
+                        "31-Mar-22": "-778423532",
+                        "31-Mar-21": "-686412516"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 94.92,
+                        "x1": 523.16,
+                        "top": 510.79,
+                        "bottom": 520.73
+                    }
+                },
+                {
+                    "label": "Sub Total (pos yang tidak akan direklasifikasi)",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "2759865251",
+                        "31-Mar-21": "2433644375"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.38,
+                        "top": 535.27,
+                        "bottom": 545.21
+                    }
+                },
+                {
+                    "label": "Penyesuaian akibat penjabaran laporan keuangan dalam mata uang asing",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "-246248879",
+                        "31-Mar-21": "491752571"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.43,
+                        "top": 584.23,
+                        "bottom": 594.17
+                    }
+                },
+                {
+                    "label": "Sub Total (pos yang akan direklasifikasi)",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "-246248879",
+                        "31-Mar-21": "491752571"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.43,
+                        "top": 596.47,
+                        "bottom": 606.41
+                    }
+                },
+                {
+                    "label": "Penghasilan Komprehensif lain Tahun Berjalan",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "2513616372",
+                        "31-Mar-21": "2925396946"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.38,
+                        "top": 620.71,
+                        "bottom": 630.65
+                    }
+                },
+                {
+                    "label": "TOTAL LABA KOMPREHENSIF TAHUN BERJALAN",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "31836487711",
+                        "31-Mar-21": "34842214381"
+                    },
+                    "page": 6,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.37,
+                        "top": 646.63,
+                        "bottom": 656.57
+                    }
+                },
+                {
+                    "label": "Laba Tahun Berjalan yang dapat diatribusikan kepada Pemilik Entitas Induk",
+                    "note": "29",
+                    "values": {
+                        "31-Mar-22": "28438756359",
+                        "31-Mar-21": "30344272874"
+                    },
+                    "page": 7,
+                    "bbox": {
+                        "x0": 124.68,
+                        "x1": 520.37,
+                        "top": 167.35,
+                        "bottom": 177.29
+                    }
+                },
+                {
+                    "label": "Laba Tahun Berjalan yang dapat diatribusikan kepada Kepentingan Non Pengendali",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "884114980",
+                        "31-Mar-21": "1572544561"
+                    },
+                    "page": 7,
+                    "bbox": {
+                        "x0": 124.68,
+                        "x1": 520.38,
+                        "top": 179.59,
+                        "bottom": 189.53
+                    }
+                },
+                {
+                    "label": "Total laba komprehensif yang dapat diatribusikan kepada Pemilik Entitas Induk",
+                    "note": null,
+                    "values": {
+                        "31-Mar-22": "30952372731",
+                        "31-Mar-21": "33269669820"
+                    },
+                    "page": 7,
+                    "bbox": {
+                        "x0": 124.68,
+                        "x1": 520.37,
+                        "top": 229.99,
+                        "bottom": 239.93
+                    }
+                },
+                {
+                    "label": "Total laba komprehensif yang dapat diatribusikan kepada Kepentingan Non Pengendali",
+                    "note": "23",
+                    "values": {
+                        "31-Mar-22": "884114980",
+                        "31-Mar-21": "1572544561"
+                    },
+                    "page": 7,
+                    "bbox": {
+                        "x0": 124.68,
+                        "x1": 520.38,
+                        "top": 242.23,
+                        "bottom": 252.17
+                    }
+                },
+                {
+                    "label": "Laba per saham dasar - Pemilik Entitas Induk",
+                    "note": "29",
+                    "values": {
+                        "31-Mar-22": "40.70",
+                        "31-Mar-21": "43.42"
+                    },
+                    "page": 7,
+                    "bbox": {
+                        "x0": 109.8,
+                        "x1": 520.44,
+                        "top": 292.39,
+                        "bottom": 302.33
+                    }
+                }
+            ]
+        }
+    }
+]

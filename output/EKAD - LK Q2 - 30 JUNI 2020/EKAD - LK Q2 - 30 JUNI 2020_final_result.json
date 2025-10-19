@@ -1,0 +1,664 @@
+[
+    {
+        "Assets (Current / Non-current)": {
+            "as_of": [
+                "30-Jun-20",
+                "31-Dec-19"
+            ],
+            "current_assets": [
+                {
+                    "item": "Kas dan setara kas",
+                    "30-Jun-20": 260109829603,
+                    "31-Dec-19": 161870307059
+                },
+                {
+                    "item": "Deposito berjangka",
+                    "30-Jun-20": 16753487666,
+                    "31-Dec-19": 18442097187
+                },
+                {
+                    "item": "Investasi jangka pendek",
+                    "30-Jun-20": 12362448518,
+                    "31-Dec-19": 12682833339
+                },
+                {
+                    "item": "Piutang usaha - Pihak ketiga (neto)",
+                    "30-Jun-20": 81664111721,
+                    "31-Dec-19": 102774971158,
+                    "allowance": {
+                        "30-Jun-20": 1606857015,
+                        "31-Dec-19": 196996853
+                    }
+                },
+                {
+                    "item": "Piutang usaha - Pihak berelasi",
+                    "30-Jun-20": 658139885,
+                    "31-Dec-19": 648063130
+                },
+                {
+                    "item": "Piutang lain-lain - Pihak ketiga",
+                    "30-Jun-20": 218821297,
+                    "31-Dec-19": 539832921
+                },
+                {
+                    "item": "Persediaan (neto)",
+                    "30-Jun-20": 129257442667,
+                    "31-Dec-19": 183512819602,
+                    "allowance": {
+                        "30-Jun-20": 1384722861
+                    }
+                },
+                {
+                    "item": "Pajak dibayar di muka",
+                    "30-Jun-20": 1345127666,
+                    "31-Dec-19": 118515891
+                },
+                {
+                    "item": "Biaya dibayar dimuka dan uang muka",
+                    "30-Jun-20": 5284999760,
+                    "31-Dec-19": 5205164847
+                },
+                {
+                    "item": "Aset lancar lainnya",
+                    "30-Jun-20": 669393783,
+                    "31-Dec-19": 727673314
+                }
+            ],
+            "total_current_assets": {
+                "30-Jun-20": 508323802566,
+                "31-Dec-19": 486522278448
+            },
+            "non_current_assets": [
+                {
+                    "item": "Piutang pihak berelasi",
+                    "30-Jun-20": 262193140,
+                    "31-Dec-19": 266642520
+                },
+                {
+                    "item": "Investasi pada entitas asosiasi",
+                    "30-Jun-20": 415288215,
+                    "31-Dec-19": 422335597
+                },
+                {
+                    "item": "Penyertaan dalam bentuk saham",
+                    "30-Jun-20": 3134250000,
+                    "31-Dec-19": 3134250000
+                },
+                {
+                    "item": "Aset tetap (neto)",
+                    "30-Jun-20": 456151760956,
+                    "31-Dec-19": 455499161587,
+                    "akumulasi_penyusutan": {
+                        "30-Jun-20": 123888044264,
+                        "31-Dec-19": 114523762915
+                    }
+                },
+                {
+                    "item": "Aset tak berwujud (neto)",
+                    "30-Jun-20": 760633750,
+                    "31-Dec-19": 912760500,
+                    "akumulasi_amortisasi": {
+                        "30-Jun-20": 760633750,
+                        "31-Dec-19": 608507000
+                    }
+                },
+                {
+                    "item": "Aset pajak tangguhan",
+                    "30-Jun-20": 11501004871,
+                    "31-Dec-19": 11314913994
+                },
+                {
+                    "item": "Taksiran tagihan restitusi pajak penghasilan",
+                    "30-Jun-20": 98059000,
+                    "31-Dec-19": 185964000
+                },
+                {
+                    "item": "Uang muka perolehan aset tetap",
+                    "30-Jun-20": 2861735000,
+                    "31-Dec-19": 9976042919
+                }
+            ],
+            "total_non_current_assets": {
+                "30-Jun-20": 475184924932,
+                "31-Dec-19": 481712071117
+            },
+            "total_assets": {
+                "30-Jun-20": 983508727498,
+                "31-Dec-19": 968234349565
+            }
+        }
+    },
+    {
+        "Liabilities (Current / Non-current)": {
+            "Current": {
+                "items": [
+                    {
+                        "name": "Utang bank jangka pendek",
+                        "notes": [
+                            "2p",
+                            "14",
+                            "32"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 6529778200,
+                            "2019-12-31": 12082133040
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 190.16,
+                            "bottom": 197.96
+                        }
+                    },
+                    {
+                        "name": "Utang usaha",
+                        "group": true,
+                        "coords": {
+                            "page": 5,
+                            "top": 199.76,
+                            "bottom": 207.56
+                        },
+                        "items": [
+                            {
+                                "name": "Pihak ketiga",
+                                "notes": [
+                                    "2p",
+                                    "15",
+                                    "32"
+                                ],
+                                "amounts": {
+                                    "2020-06-30": 14760436599,
+                                    "2019-12-31": 26188686196
+                                },
+                                "coords": {
+                                    "page": 5,
+                                    "top": 209.36,
+                                    "bottom": 217.16
+                                }
+                            },
+                            {
+                                "name": "Pihak berelasi",
+                                "notes": [
+                                    "2d",
+                                    "29"
+                                ],
+                                "amounts": {
+                                    "2020-06-30": 1752430155,
+                                    "2019-12-31": 3227732914
+                                },
+                                "coords": {
+                                    "page": 5,
+                                    "top": 218.96,
+                                    "bottom": 226.76
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Utang pajak",
+                        "notes": [
+                            "2t",
+                            "16c"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 8836265129,
+                            "2019-12-31": 11368519077
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 228.56,
+                            "bottom": 236.36
+                        }
+                    },
+                    {
+                        "name": "Liabilitas imbalan kerja jangka pendek",
+                        "notes": [
+                            "2q",
+                            "17",
+                            "32"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 76685271,
+                            "2019-12-31": 5615492438
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 238.16,
+                            "bottom": 245.96
+                        }
+                    },
+                    {
+                        "name": "Beban Akrual",
+                        "notes": [
+                            "2r",
+                            "18",
+                            "32"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 1447142534,
+                            "2019-12-31": 1619848964
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 247.76,
+                            "bottom": 255.56
+                        }
+                    },
+                    {
+                        "name": "Utang dividen",
+                        "notes": [
+                            "2k",
+                            "34"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 655412919,
+                            "2019-12-31": 655412919
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 257.36,
+                            "bottom": 265.16
+                        }
+                    },
+                    {
+                        "name": "Uang muka pelanggan",
+                        "notes": [
+                            "2r",
+                            "32"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 129169152,
+                            "2019-12-31": 90804712
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 266.96,
+                            "bottom": 274.76
+                        }
+                    },
+                    {
+                        "name": "Utang jangka panjang yang jatuh tempo dalam waktu satu tahun",
+                        "group": true,
+                        "coords": [
+                            {
+                                "page": 5,
+                                "top": 276.56,
+                                "bottom": 284.36
+                            },
+                            {
+                                "page": 5,
+                                "top": 286.16,
+                                "bottom": 293.96
+                            }
+                        ],
+                        "items": [
+                            {
+                                "name": "Utang Bank",
+                                "notes": [
+                                    "2p",
+                                    "14",
+                                    "32"
+                                ],
+                                "amounts": {
+                                    "2020-06-30": 7784742719,
+                                    "2019-12-31": 8142691504
+                                },
+                                "coords": {
+                                    "page": 5,
+                                    "top": 295.76,
+                                    "bottom": 303.56
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Utang Lain-Lain",
+                        "notes": [
+                            "2p",
+                            "33"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 1788768213,
+                            "2019-12-31": 1346207821
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 305.36,
+                            "bottom": 313.16
+                        }
+                    }
+                ],
+                "total": {
+                    "name": "Jumlah liabilitas jangka pendek",
+                    "amounts": {
+                        "2020-06-30": 43760830891,
+                        "2019-12-31": 70337529585
+                    },
+                    "coords": {
+                        "page": 5,
+                        "top": 317.24,
+                        "bottom": 325.04
+                    }
+                }
+            },
+            "Non-current": {
+                "items": [
+                    {
+                        "name": "Utang jangka panjang - setelah dikurangi bagian yang jatuh tempo dalam waktu satu tahun",
+                        "group": true,
+                        "coords": [
+                            {
+                                "page": 5,
+                                "top": 336.44,
+                                "bottom": 344.24
+                            },
+                            {
+                                "page": 5,
+                                "top": 346.04,
+                                "bottom": 353.84
+                            }
+                        ],
+                        "items": [
+                            {
+                                "name": "Utang Bank",
+                                "notes": [
+                                    "2p",
+                                    "14",
+                                    "32"
+                                ],
+                                "amounts": {
+                                    "2020-06-30": 4893189061,
+                                    "2019-12-31": 8108719583
+                                },
+                                "coords": {
+                                    "page": 5,
+                                    "top": 355.64,
+                                    "bottom": 363.44
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Liabilitas atas imbalan pasca kerja",
+                        "notes": [
+                            "2q",
+                            "3",
+                            "17",
+                            "32"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 30996962479,
+                            "2019-12-31": 30996962479
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 365.24,
+                            "bottom": 373.04
+                        }
+                    },
+                    {
+                        "name": "Liabilitas Pajak Tangguhan",
+                        "notes": [
+                            "2t",
+                            "3",
+                            "16d"
+                        ],
+                        "amounts": {
+                            "2020-06-30": 6143335572,
+                            "2019-12-31": 6247587096
+                        },
+                        "coords": {
+                            "page": 5,
+                            "top": 374.84,
+                            "bottom": 382.64
+                        }
+                    }
+                ],
+                "total": {
+                    "name": "Jumlah liabilitas jangka panjang",
+                    "amounts": {
+                        "2020-06-30": 42033487112,
+                        "2019-12-31": 45353269158
+                    },
+                    "coords": {
+                        "page": 5,
+                        "top": 384.44,
+                        "bottom": 392.24
+                    }
+                }
+            },
+            "Total Liabilities": {
+                "name": "Jumlah Liabilitas",
+                "amounts": {
+                    "2020-06-30": 85794318003,
+                    "2019-12-31": 115690798743
+                },
+                "coords": {
+                    "page": 5,
+                    "top": 394.04,
+                    "bottom": 401.84
+                }
+            }
+        }
+    },
+    {
+        "Equity": {
+            "30-Jun-20": {
+                "ModalSaham": 34938750000,
+                "TambahanModalDisetorBersih": 138490000,
+                "KomponenEkuitasLain": {
+                    "SelisihTransaksiPerubahanEkuitasEntitasAnak": -3528637968,
+                    "SelisihKursPenjabaranLaporanKeuangan": 10210306723,
+                    "KeuntunganBelumDirealisasiNilaiWajarEfekTersediaUntukDijual": 1348257965,
+                    "PengukuranKembaliProgramImbalanPasti": -6568468076,
+                    "SurplusRevaluasiAsetTetapNeto": 277525733948
+                },
+                "SaldoLaba": {
+                    "BelumDitentukanPenggunaannya": 548517205218,
+                    "TelahDitentukanPenggunaannyaDanaCadanganUmum": 7200000000
+                },
+                "EkuitasYangDapatDiatribusikanKepadaPemilikEntitasInduk": 869781637810,
+                "KepentinganNonPengendali": 27932771685,
+                "JumlahEkuitas": 897714409495
+            },
+            "31-Dec-19": {
+                "ModalSaham": 34938750000,
+                "TambahanModalDisetorBersih": 138490000,
+                "KomponenEkuitasLain": {
+                    "SelisihTransaksiPerubahanEkuitasEntitasAnak": -3528637968,
+                    "SelisihKursPenjabaranLaporanKeuangan": 12490802193,
+                    "KeuntunganBelumDirealisasiNilaiWajarEfekTersediaUntukDijual": 1668642786,
+                    "PengukuranKembaliProgramImbalanPasti": -6568468076,
+                    "SurplusRevaluasiAsetTetapNeto": 279121063456
+                },
+                "SaldoLaba": {
+                    "BelumDitentukanPenggunaannya": 500231376509,
+                    "TelahDitentukanPenggunaannyaDanaCadanganUmum": 7200000000
+                },
+                "EkuitasYangDapatDiatribusikanKepadaPemilikEntitasInduk": 825692018900,
+                "KepentinganNonPengendali": 26851531922,
+                "JumlahEkuitas": 852543550822
+            }
+        }
+    },
+    {
+        "Income Statement Items": {
+            "PENJUALAN BERSIH": {
+                "note": "2r,23",
+                "page": 6,
+                "top": 179.09,
+                "bottom": 188.44,
+                "30-Jun-20": "337,061,626,894",
+                "30-Jun-19": "371,527,441,175"
+            },
+            "BEBAN POKOK PENJUALAN": {
+                "note": "2r,24",
+                "page": 6,
+                "top": 190.73,
+                "bottom": 200.09,
+                "30-Jun-20": "(229,867,100,641)",
+                "30-Jun-19": "(262,865,340,004)"
+            },
+            "LABA BRUTO": {
+                "page": 6,
+                "top": 214.01,
+                "bottom": 223.37,
+                "30-Jun-20": "107,194,526,253",
+                "30-Jun-19": "108,662,101,171"
+            },
+            "Beban Usaha": {
+                "note": "2r,25",
+                "page": 6,
+                "top": 237.29,
+                "bottom": 246.64,
+                "30-Jun-20": "(49,985,924,703)",
+                "30-Jun-19": "(52,101,917,321)"
+            },
+            "Pendapatan (Beban) Operasi Lain": {
+                "note": "2r,11,26",
+                "page": 6,
+                "top": 248.93,
+                "bottom": 258.28,
+                "30-Jun-20": "(729,917,091)",
+                "30-Jun-19": "(3,523,770,707)"
+            },
+            "LABA USAHA": {
+                "page": 6,
+                "top": 272.21,
+                "bottom": 281.56,
+                "30-Jun-20": "56,478,684,459",
+                "30-Jun-19": "53,036,413,143"
+            },
+            "Pendapatan Keuangan": {
+                "note": "2x,27",
+                "page": 6,
+                "top": 294.77,
+                "bottom": 304.13,
+                "30-Jun-20": "3,763,614,224",
+                "30-Jun-19": "1,549,561,107"
+            },
+            "Beban Keuangan": {
+                "note": "2x,27",
+                "page": 6,
+                "top": 306.41,
+                "bottom": 315.76,
+                "30-Jun-20": "(940,664,384)",
+                "30-Jun-19": "(838,237,377)"
+            },
+            "LABA SEBELUM PAJAK": {
+                "page": 6,
+                "top": 329.69,
+                "bottom": 339.05,
+                "30-Jun-20": "59,301,634,299",
+                "30-Jun-19": "53,747,736,873"
+            },
+            "Pajak Kini": {
+                "note": "2t,3,16d",
+                "page": 6,
+                "top": 364.61,
+                "bottom": 373.96,
+                "30-Jun-20": "(11,715,986,211)",
+                "30-Jun-19": "(13,123,095,000)"
+            },
+            "Pajak tangguhan": {
+                "note": "2t,3,16d",
+                "page": 6,
+                "top": 376.25,
+                "bottom": 385.61,
+                "30-Jun-20": "186,090,876",
+                "30-Jun-19": "513,315,346"
+            },
+            "Jumlah Beban Pajak - Bersih": {
+                "note": "2t,3,16d",
+                "page": 6,
+                "top": 387.89,
+                "bottom": 397.25,
+                "30-Jun-20": "(11,529,895,335)",
+                "30-Jun-19": "(12,609,779,654)"
+            },
+            "LABA TAHUN BERJALAN": {
+                "page": 6,
+                "top": 410.81,
+                "bottom": 420.16,
+                "30-Jun-20": "47,771,738,964",
+                "30-Jun-19": "41,137,957,219"
+            },
+            "Kerugian dari perubahan nilai wajar aset keuangan yang tersedia untuk dijual": {
+                "note": "2j,6",
+                "page": 6,
+                "top": 458.93,
+                "bottom": 479.93,
+                "30-Jun-20": "(320,384,821)",
+                "30-Jun-19": "4,120,215,379"
+            },
+            "Penyesuaian akibat penjabaran laporan keuangan dalam mata uang asing": {
+                "note": "2c",
+                "page": 6,
+                "top": 482.21,
+                "bottom": 503.2,
+                "30-Jun-20": "(2,280,495,470)",
+                "30-Jun-19": "(1,285,759,115)"
+            },
+            "Jumlah (OCI)": {
+                "page": 6,
+                "top": 505.49,
+                "bottom": 514.84,
+                "30-Jun-20": "(2,600,880,291)",
+                "30-Jun-19": "2,834,456,264"
+            },
+            "Jumlah Penghasilan Komprehensif Lain": {
+                "page": 6,
+                "top": 528.41,
+                "bottom": 537.76,
+                "30-Jun-20": "(2,600,880,291)",
+                "30-Jun-19": "2,834,456,264"
+            },
+            "JUMLAH LABA KOMPREHENSIF TAHUN BERJALAN": {
+                "page": 6,
+                "top": 552.89,
+                "bottom": 562.25,
+                "30-Jun-20": "45,170,858,673",
+                "30-Jun-19": "43,972,413,483"
+            },
+            "Laba yang dapat diatribusikan kepada - Pemilik Entitas Induk": {
+                "note": "2c,28",
+                "page": 7,
+                "top": 202.37,
+                "bottom": 211.73,
+                "30-Jun-20": "46,690,499,201",
+                "30-Jun-19": "38,353,758,624"
+            },
+            "Laba yang dapat diatribusikan kepada - Kepentingan Non Pengendali": {
+                "note": "2c",
+                "page": 7,
+                "top": 214.01,
+                "bottom": 223.37,
+                "30-Jun-20": "1,081,239,763",
+                "30-Jun-19": "2,784,198,595"
+            },
+            "Penghasilan kompehensif lain yang dapat diatribusikan kepada - Pemilik Entitas Induk": {
+                "note": "2c",
+                "page": 7,
+                "top": 261.77,
+                "bottom": 271.13,
+                "30-Jun-20": "44,089,618,910",
+                "30-Jun-19": "41,188,214,888"
+            },
+            "Penghasilan kompehensif lain yang dapat diatribusikan kepada - Kepentingan Non Pengendali": {
+                "note": "2c,22",
+                "page": 7,
+                "top": 273.41,
+                "bottom": 282.76,
+                "30-Jun-20": "1,081,239,763",
+                "30-Jun-19": "2,784,198,595"
+            },
+            "Laba per saham (dalam rupiah) - Dasar dan dilusian": {
+                "note": "2s,28",
+                "page": 7,
+                "top": 309.17,
+                "bottom": 318.52,
+                "30-Jun-20": "66.82",
+                "30-Jun-19": "54.89"
+            }
+        }
+    }
+]
